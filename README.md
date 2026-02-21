@@ -1,1 +1,5 @@
-# soccer-hub
+SoccerHub 🏆A modern, football-themed quiz application built with React, Tailwind CSS, and Firebase. Create custom challenges, compete with friends, and climb the Hall of Fame leaderboard!🚀 FeaturesMatch Arena: Browse and play quizzes created by the community.Tactics Creator: Design your own football challenges with custom questions and answers.Hall of Fame: Global leaderboard tracking "Manager XP" (Score).Responsive Design: Fully optimized for mobile and desktop "stadium" experiences.🛠️ Tech StackFrontend: React.jsStyling: Tailwind CSSIcons: Lucide-ReactBackend: Firebase (Firestore & Authentication)🏁 Getting Started1. Clone the repositorygit clone [https://github.com/your-username/soccer-hub.git](https://github.com/your-username/soccer-hub.git)
+cd soccer-hub
+2. Install dependenciesnpm install
+3. Setup FirebaseCreate a project at Firebase Console.Enable Firestore Database and Anonymous Authentication.Copy your Web SDK configuration and add it to your environment variables or directly into the app initialization.4. Run the appnpm start
+📜 LicenseThis project is open-source and available under the MIT License.
